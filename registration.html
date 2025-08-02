@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration - CodeContest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: #212529;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      transition: all 0.3s ease;
+    }
+    .nav-link:hover {
+      background-color: #ffc107;
+      color: #212529 !important;
+      border-radius: 10px;
+      padding: 5px 10px;
+    }
+    .form-container {
+      background: #ffffff;
+      border: 4px solid #ffc107;
+      padding: 50px;
+      border-radius: 20px;
+      margin-top: 60px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .form-title {
+      font-weight: bold;
+      margin-bottom: 30px;
+      text-align: center;
+      color: #343a40;
+    }
+    label {
+      font-weight: 500;
+      color: #343a40;
+    }
+    .form-control, .form-select {
+      border-radius: 10px;
+      border: 2px solid #ced4da;
+    }
+    .form-check-label {
+      margin-left: 5px;
+      color: #495057;
+    }
+    .btn-custom {
+      background: #17a2b8;
+      color: white;
+      padding: 10px 30px;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+    .btn-custom:hover {
+      background: #138496;
+    }
+    .footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      background-color: #212529;
+      color: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="home.html">CodeContest</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="registration.html">Registration</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="form-container">
+    <h2 class="form-title"><i class="fas fa-user-edit"></i> Contest Registration</h2>
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-control" placeholder="Enter your full name">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Address</label>
+        <textarea class="form-control" rows="2" placeholder="Your current address"></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" placeholder="example@email.com">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Phone Number</label>
+        <input type="tel" class="form-control" placeholder="e.g. +1234567890">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Date of Birth</label>
+        <input type="date" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Upload Profile Picture</label>
+        <input type="file" class="form-control">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Favorite Programming Language</label>
+        <select class="form-select">
+          <option selected>Select a language</option>
+          <option>C</option>
+          <option>C++</option>
+          <option>Python</option>
+          <option>Java</option>
+          <option>JavaScript</option>
+          <option>Go</option>
+          <option>Rust</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Experience Level</label><br>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="beginner">
+          <label class="form-check-label" for="beginner">Beginner</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="intermediate">
+          <label class="form-check-label" for="intermediate">Intermediate</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="checkbox" id="advanced">
+          <label class="form-check-label" for="advanced">Advanced</label>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Have you participated before?</label><br>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="participated" id="yes">
+          <label class="form-check-label" for="yes">Yes</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="participated" id="no">
+          <label class="form-check-label" for="no">No</label>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Preferred Contest Mode</label>
+        <select class="form-select">
+          <option selected>Select mode</option>
+          <option>Online</option>
+          <option>Offline (On-site)</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Comments / Questions</label>
+        <textarea class="form-control" rows="3" placeholder="Let us know if you have any questions..."></textarea>
+      </div>
+
+      <div class="form-check mb-4">
+        <input class="form-check-input" type="checkbox" id="terms">
+        <label class="form-check-label" for="terms">
+          I agree to the <a href="#">terms and conditions</a>
+        </label>
+      </div>
+
+      <div class="text-center mt-4">
+        <button type="submit" class="btn btn-custom"><i class="fas fa-paper-plane"></i> Submit</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="container">
+  <div class="footer mt-5">
+    <p><marquee direction="right">&copy; 2025 CodeContest. All rights reserved.</marquee></p>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
